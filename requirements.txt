@@ -1,0 +1,15 @@
+altair
+chromadb
+datasets
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-openai
+llama-index-vector-stores-chroma
+numpy
+pandas
+pyarrow
+ragas
+scikit-learn
+sentence-transformers
+streamlit
+python-dotenv
