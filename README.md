@@ -103,7 +103,4 @@ python monitor.py
 - **Brand filtering** requires a mapping file: `data/brand_map.csv` with columns `brand`, `asin`, and/or `parent_asin`.
 - **Price data** is not in the dataset. The Streamlit app supports a user‑uploaded CSV with columns `date` and `price`.
 
-## Interview‑Ready Nuances
-1. **Evidence Weighting** ensures high‑impact reviews are prioritized, not just semantically similar ones.
-2. **Recursive “Why” Analysis** surfaces likely root cause patterns rather than surface‑level complaints.
-3. **Loop‑Closure Metric** links NLP output to business value: time‑to‑insight.
+
